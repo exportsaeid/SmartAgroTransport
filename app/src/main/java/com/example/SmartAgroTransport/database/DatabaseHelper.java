@@ -29,7 +29,7 @@ import java.util.UUID;
 public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "invoice_db";
-    private static final int DATABASE_VERSION = 18; // افزایش به 18 برای جدول attachments
+    private static final int DATABASE_VERSION = 19; // افزایش برای رفع خطای Downgrade
 
     // جدول فاکتورها
     private static final String TABLE_INVOICES = "invoices";
