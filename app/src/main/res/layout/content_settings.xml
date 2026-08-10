@@ -1,19 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+    android:background="#F5F7FA"
+    android:fillViewport="true">
 
-    <fragment
-        android:id="@+id/nav_host_fragment_content_settings"
-        android:name="androidx.navigation.fragment.NavHostFragment"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        app:defaultNavHost="true"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:navGraph="@navigation/nav_graph" />
-</androidx.constraintlayout.widget.ConstraintLayout>
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="16dp"
+      android:layoutDirection="ltr">
+
+    <!-- هدر -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+      <ImageView
+          android:id="@+id/backButtonSettings"
+          android:layout_width="36dp"
+          android:layout_height="36dp"
+          android:src="@drawable/ic_arrow_back"
+          android:contentDescription="برگشت"
+          android:background="?attr/selectableItemBackgroundBorderless"
+          android:padding="6dp"
+          app:tint="#1976D2" />
+
+      <TextView
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_weight="1"
+          android:text="ارتباط با پشتیبانی"
+          android:textSize="22sp"
+          android:textStyle="bold"
+          android:textColor="#1976D2"
+          android:gravity="center" />
+
+      <View
+          android:layout_width="36dp"
+          android:layout_height="36dp"
+          android:visibility="invisible" />
+    </LinearLayout>
+
+    <!-- ========== بخش امنیت و بکاپ ========== -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="@android:color/white">
+
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- ========== بخش ارتباط با پشتیبانی ========== -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="@android:color/white">
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:gravity="center"
+          android:orientation="vertical"
+          android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/imgWhatsapp"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/circle_light_green_bg"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="14dp"
+            android:src="@drawable/ic_whatsapp" />
+
+        <TextView
+            android:id="@+id/tvSupportText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:text="📱 ارتباط با پشتیبانی"
+            android:textColor="#333333"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPhoneNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="8dp"
+            android:text="📞 +989010388244"
+            android:textColor="#1976D2"
+            android:textSize="16sp"
+            android:background="@drawable/rounded_blue_bg" />
+
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:drawableStart="@drawable/ic_email"
+            android:drawablePadding="8dp"
+            android:text=" nobarexport@gmail.com"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:background="?attr/selectableItemBackground"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp" />
+      </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏰ پاسخگویی: ۹ صبح تا ۹ شب"
+        android:textSize="14sp"
+        android:textColor="#999999"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📱 نسخه ۱.۰.۰ (اصلاح‌شده امنیتی)"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+  </LinearLayout>
+</ScrollView>

@@ -999,7 +999,7 @@ public class MainActivity extends AppCompatActivity implements MainView, Navigat
             Intent intent = new Intent(MainActivity.this, SettingsActivity.class);
             startActivity(intent);
         } else if (id == R.id.nav_contact) {
-            Intent intent = new Intent(MainActivity.this, SettingsActivity.class);
+            Intent intent = new Intent(MainActivity.this, Content_settings.class);
             startActivity(intent);
         } else if (id == R.id.nav_about) {
             // راه‌اندازی صفحه درباره با کتابخانه

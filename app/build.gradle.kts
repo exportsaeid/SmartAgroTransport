@@ -47,6 +47,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.activity:activity-ktx:1.13.0")
     implementation ("com.mikepenz:aboutlibraries:10.9.2")
     // کتابخانه‌های پایدار و رسمی
     implementation("androidx.appcompat:appcompat:1.6.1")
