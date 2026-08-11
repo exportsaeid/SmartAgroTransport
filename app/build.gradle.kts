@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "ir.smartagro.transport"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "ir.smartagro.transport"
         minSdk = 23
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -65,7 +65,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel:2.7.0")
     implementation("androidx.lifecycle:lifecycle-livedata:2.7.0")
     implementation("androidx.lifecycle:lifecycle-runtime:2.7.0")
-    implementation("androidx.activity:activity:1.8.2")
+    // implementation("androidx.activity:activity:1.8.2") // Removed to avoid conflict with activity-ktx:1.13.0
     // OSMDroid
     implementation("org.osmdroid:osmdroid-android:6.1.14")
     implementation("org.osmdroid:osmdroid-wms:6.1.10")
